@@ -1,0 +1,96 @@
+﻿<Window x:Class="WindowsApplications.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WindowsApplications"
+        mc:Ignorable="d"
+        Loaded="Window_Loaded"
+        Title="WPF Basics" Height="600" Width="400">
+    <Border Padding="10">
+        <StackPanel>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+
+                <Button x:Name="applybtn" Margin="0 0 10 0" Grid.Column="0" Content="Apply" Click="applybtn_Click"></Button>
+                <Button Margin="0,0,10,0" Grid.Column="1" Content="Reset" Height="20" VerticalAlignment="Top" Click="Button_Click"></Button>
+                <Button Margin="0 0 10 0" Grid.Column="2" Content="Refresh"></Button>
+
+            </Grid>
+            <TextBlock Text="Pluse Property" FontWeight="Bold" Margin="0 10"/>
+            <!--Description textBox-->
+            <TextBlock Text="Description"/>
+            <TextBox x:Name="descriptiontxt" Padding="2"/>
+            <!--status and revised button -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Margin="0 0 10 0">
+                    <TextBlock Text="Status"/>
+                    <TextBox IsReadOnly="True" Background="#eee" Padding="2"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1">
+                    <TextBlock Text="Revised"/>
+                    <TextBox IsReadOnly="True" Background="#eee" Padding="2"/>
+                </StackPanel>
+            </Grid>
+
+            <!--Part Number-->
+            <TextBlock Text="Part Number"/>
+            <TextBox x:Name="parttxt" IsReadOnly="True" Background="#eee" Padding="2"/>
+
+            <TextBlock Text="Raw Material" FontWeight="Bold" Margin="0 10"/>
+
+            <TextBlock Text="Material"/>
+            <ComboBox Padding="2"/>
+
+            <TextBlock Text="Manfaction Info" FontWeight="Bold" Margin="0 10"/>
+
+            <TextBlock Text="Work Center"/>
+
+            <!--status and revised button -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Margin="0 5 10 0">
+                    <CheckBox Checked="checkbox_checked" IsChecked="True" x:Name="a" Content="Weld"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="b"  Content="Assmely"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="c" Content="Laser"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="d" Content="Plasma"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="e" Content="Purchase"></CheckBox>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Margin="0 5 10 0">
+                    <CheckBox Checked="checkbox_checked" x:Name="f" Content="Weld"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="g" Content="Assmely"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="h" Content="Laser"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="i" Content="Plasma"></CheckBox>
+                    <CheckBox Checked="checkbox_checked" x:Name="j" Content="Purchase"></CheckBox>
+                </StackPanel>
+            </Grid>
+
+            <TextBlock Text="Finshed"/>
+            <ComboBox x:Name="PaintCombo" SelectedIndex="0" Padding="2" SelectionChanged="PaintCombo_SelectionChanged">
+                <ComboBoxItem>Paint</ComboBoxItem>
+                <ComboBoxItem>NotPaint</ComboBoxItem>
+            </ComboBox>
+
+            <TextBlock Text="Additional Info" FontWeight="Bold" Margin="0 10"/>
+            <!--Description textBox-->
+            <TextBlock Text="Notes"/>
+            <TextBox x:Name="notestxt" Padding="2"/>
+        </StackPanel>
+    </Border>
+</Window>
